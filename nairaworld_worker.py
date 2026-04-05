@@ -68,7 +68,7 @@ def solve_captcha(driver):
         logging.error(f"Error during CAPTCHA solving: {e}")
         return False
 
-def register_user(referral_code="RAGZUJC7", proxy=None):
+def register_user(referral_code="0Y5QBHPJ", proxy=None):
     data = generate_realistic_data()
     logging.info(f"Attempting Registration: {data['name']} - Phone: {data['phone']}")
     
